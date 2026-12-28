@@ -1,4 +1,4 @@
-# Agente-de-QA-e-Compliance-Banc-rio
+# Agente-de-QA-e-Compliance-Bancário
 Como aplicar Inteligência Artificial Generativa e Agentes na prática para elevar a qualidade (QA) e o compliance de produtos bancários?
 
 Dando sequência aos meus projetos práticos na Oracle Cloud Infrastructure (OCI) — unindo minha vivência em squads ágeis do setor financeiro e minha certificação CTFL às certificações OCI AI Foundations e OCI Agentic AI — construí uma segunda Prova de Conceito (PoC): um Agente Especialista em QA Bancário e Compliance.
